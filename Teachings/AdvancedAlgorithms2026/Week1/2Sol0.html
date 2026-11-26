@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Hovakhshatra - Advanced Algorithms 2026-27</title>
+</head>
+
+<body>
+
+    <p>
+        Return to <b><a href="/index.html">Home</a></b><br>
+        Return to <b><a href="/Teachings/AdvancedAlgorithms2026/page_teaching_2026_advanced_algorithm.html">Advanced Algorithms 2026-27</a></b>
+    </p>
+
+    <h1>💡Lab session 0 - Solutions</h1>
+
+    <p>
+        Below you will find model answers for the tasks of Lab session 0. Try to attempt the tasks before looking at their answers.
+    </p>
+
+    <p><a href="https://drive.google.com/file/d/1fG1fSnhg-5pGDIbIaT3FPQDB24HRtbBt/view?usp=sharing">Lab solutions.</a></p>
+
+    <p>
+        You may feel that you know definitions of Python types and that is all, but actually there are more to be careful about types. You can easily end up with a syntax or a logic error by overlooking this simple concept. For example when you use <span style="background-color: rgb(212, 212, 212);">input()</span> function of Python, by default whatever the user is typing is received as a string. So if you had a line<br>
+        <span style="background-color: rgb(212, 212, 212);">x = input( "Please insert a Boolean value:" )</span><br>
+        and then you ask Python to show type of <span style="background-color: rgb(212, 212, 212);">x</span> using <span style="background-color: rgb(212, 212, 212);">type( x )</span>, you will receive <span style="background-color: rgb(212, 212, 212);">str</span>. If you want the received value to be in another type, you need to convert it. For example you can use <span style="background-color: rgb(212, 212, 212);">bool()</span> to convert something to a <span style="background-color: rgb(212, 212, 212);">bool</span> type. Now if the user type False, you get a Boolean type value for <span style="background-color: rgb(212, 212, 212);">x</span>, but the value itself won't be the value False! ^_^ The function <span style="background-color: rgb(212, 212, 212);">bool()</span> doesn't understand a human language, it is programmed to convert anything other than empty string, empty list and 0 to True. If instead of typing False and then hitting enter, I type nothing and then hit enter, then <span style="background-color: rgb(212, 212, 212);">x</span> will be assigned the value <span style="background-color: rgb(212, 212, 212);">False</span>. You can use an if-statement to force the string <span style="background-color: rgb(212, 212, 212);">"False"</span> to be converted to the Boolean False.
+    </p>
+
+    <script>
+        if (screen.availWidth < 692) {
+            document.write('<img src="/Teachings/AdvancedAlgorithms2026/Photos/Python_be_careful_about_types.png" alt="Screenshot from IDLE window with the codes related to the description in a previous paragraph." style = "display: block; margin-left: auto; margin-right: auto; width: 50%" > <br>')
+        }
+        else {
+            document.write('<img src="/Teachings/AdvancedAlgorithms2026/Photos/Python_be_careful_about_types.png" alt="Screenshot from IDLE window with the codes related to the description in a previous paragraph." >')
+        }
+    </script>
+
+    <p>
+        Here is a link from w3schools website about the Boolean type and it also tells you how the <span style="background-color: rgb(212, 212, 212);">bool()</span> function works. Similarly you can find about other types in this website. If you still need to refresh some concepts from Python please go through the concepts in this website as suggested in the PDF file of the lab material questions too.
+    </p>
+
+    <p><a href="https://www.w3schools.com/python/python_booleans.asp">https://www.w3schools.com/python/python_booleans.asp</a></p>
+
+    
+
+    <p><br></p>
+
+    <p>
+        <h1>Flag counter</h1>
+        <p>This flag counter counts the number of visitors to my homepages, not only this page :)<br>
+            <br>
+            <a href="https://info.flagcounter.com/qDyy"><img
+                    src="https://s01.flagcounter.com/count2/qDyy/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_250/viewers_0/labels_0/pageviews_1/flags_1/percent_0/"
+                    alt="Free counters!" border="0"></a>
+        </p>
+    </p>
+
+</body>
+
+</html>
